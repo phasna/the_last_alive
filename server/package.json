@@ -1,0 +1,23 @@
+{
+  "name": "last-one-alive-server",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/index.js",
+    "dev:host": "SHOW_HOST_HELP=1 node src/index.js",
+    "dev:watch": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "db:seed": "node scripts/seed-database.mjs",
+    "db:status": "node scripts/db-status.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.14.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "pdf-parse": "^2.4.5"
+  }
+}
