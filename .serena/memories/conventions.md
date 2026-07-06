@@ -1,0 +1,6 @@
+- Both `client/` and `server/` are ESM (`"type": "module"`); `Backend/` (unrelated scratch app, see `mem:core`) is CommonJS — don't mix require/import across that boundary.
+- Server: strict layering `mem:server/core` (routes → controllers → services/repositories → db); never put SQL outside `repositories/`.
+- Server file naming encodes its layer via suffix (`.routes.js`, `.controller.js`, `.service.js`, `.repository.js`, `.socket.js`); game-engine classes are bare PascalCase.
+- Client components are PascalCase `.jsx`, one per file; reusable UI primitives live in `components/ui/`, page chrome in `components/layout/`, feature components flat in `components/`.
+- No linter/formatter configured — no enforced style tool, just follow existing file patterns by inspection (`mem:task_completion`).
+- User-facing strings/comments in the codebase (e.g. `app.js` 404 hint, README) are in French — match this when adding user-facing text or comments in French-language files.
