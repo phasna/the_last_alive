@@ -1,0 +1,6 @@
+{
+  "version": "1",
+  "name": "last-one-alive-server",
+  "type": "collection",
+  "ignore": ["node_modules", ".git"]
+}

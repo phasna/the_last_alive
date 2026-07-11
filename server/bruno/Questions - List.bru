@@ -1,0 +1,15 @@
+meta {
+  name: Questions - List
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/questions?category=all&limit=50
+  body: none
+  auth: none
+  params:query {
+    category: all
+    limit: 50
+  }
+}
